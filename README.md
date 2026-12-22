@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Saniya9506/leetcode---solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Saniya9506/leetcode---solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/Saniya9506/leetcode---solutions/tree/master/0383-ransom-note) |
+| [0451-sort-characters-by-frequency](https://github.com/Saniya9506/leetcode---solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0496-next-greater-element-i](https://github.com/Saniya9506/leetcode---solutions/tree/master/0496-next-greater-element-i) |
 | [0621-task-scheduler](https://github.com/Saniya9506/leetcode---solutions/tree/master/0621-task-scheduler) |
 | [2351-first-letter-to-appear-twice](https://github.com/Saniya9506/leetcode---solutions/tree/master/2351-first-letter-to-appear-twice) |
@@ -77,18 +78,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Saniya9506/leetcode---solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/Saniya9506/leetcode---solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Saniya9506/leetcode---solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0451-sort-characters-by-frequency](https://github.com/Saniya9506/leetcode---solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0621-task-scheduler](https://github.com/Saniya9506/leetcode---solutions/tree/master/0621-task-scheduler) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Saniya9506/leetcode---solutions/tree/master/0628-maximum-product-of-three-numbers) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Saniya9506/leetcode---solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0451-sort-characters-by-frequency](https://github.com/Saniya9506/leetcode---solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0621-task-scheduler](https://github.com/Saniya9506/leetcode---solutions/tree/master/0621-task-scheduler) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Saniya9506/leetcode---solutions/tree/master/0169-majority-element) |
 | [0383-ransom-note](https://github.com/Saniya9506/leetcode---solutions/tree/master/0383-ransom-note) |
+| [0451-sort-characters-by-frequency](https://github.com/Saniya9506/leetcode---solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0621-task-scheduler](https://github.com/Saniya9506/leetcode---solutions/tree/master/0621-task-scheduler) |
 | [2351-first-letter-to-appear-twice](https://github.com/Saniya9506/leetcode---solutions/tree/master/2351-first-letter-to-appear-twice) |
 ## Simulation
@@ -116,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/Saniya9506/leetcode---solutions/tree/master/0205-isomorphic-strings) |
 | [0383-ransom-note](https://github.com/Saniya9506/leetcode---solutions/tree/master/0383-ransom-note) |
 | [0412-fizz-buzz](https://github.com/Saniya9506/leetcode---solutions/tree/master/0412-fizz-buzz) |
+| [0451-sort-characters-by-frequency](https://github.com/Saniya9506/leetcode---solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0680-valid-palindrome-ii](https://github.com/Saniya9506/leetcode---solutions/tree/master/0680-valid-palindrome-ii) |
 | [1446-consecutive-characters](https://github.com/Saniya9506/leetcode---solutions/tree/master/1446-consecutive-characters) |
 | [2351-first-letter-to-appear-twice](https://github.com/Saniya9506/leetcode---solutions/tree/master/2351-first-letter-to-appear-twice) |
@@ -225,4 +230,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1266-minimum-time-visiting-all-points](https://github.com/Saniya9506/leetcode---solutions/tree/master/1266-minimum-time-visiting-all-points) |
+## Bucket Sort
+|  |
+| ------- |
+| [0451-sort-characters-by-frequency](https://github.com/Saniya9506/leetcode---solutions/tree/master/0451-sort-characters-by-frequency) |
 <!---LeetCode Topics End-->
