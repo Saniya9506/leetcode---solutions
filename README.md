@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Saniya9506/leetcode---solutions/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/Saniya9506/leetcode---solutions/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/Saniya9506/leetcode---solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Saniya9506/leetcode---solutions/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/Saniya9506/leetcode---solutions/tree/master/0412-fizz-buzz) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Saniya9506/leetcode---solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Saniya9506/leetcode---solutions/tree/master/1266-minimum-time-visiting-all-points) |
+| [3894-traffic-signal-color](https://github.com/Saniya9506/leetcode---solutions/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1446-consecutive-characters](https://github.com/Saniya9506/leetcode---solutions/tree/master/1446-consecutive-characters) |
 | [2262-total-appeal-of-a-string](https://github.com/Saniya9506/leetcode---solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2351-first-letter-to-appear-twice](https://github.com/Saniya9506/leetcode---solutions/tree/master/2351-first-letter-to-appear-twice) |
+| [3894-traffic-signal-color](https://github.com/Saniya9506/leetcode---solutions/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
